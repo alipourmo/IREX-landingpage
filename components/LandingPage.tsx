@@ -20,7 +20,7 @@ const auditItems = [
 const controlItems = [
   ['1', 'INFRASTRUCTURE', 'Fully deployable within your infrastructure'],
   ['2', 'DATA OWNERSHIP', 'No sensitive data leaves your environment'],
-  ['3', 'INDEPENDENCE', 'Personalised AI without external dependencies'],
+  ['3', 'INDEPENDENCE', 'Operates entirely within your environment, with no external dependencies'],
   ['4', 'DETERMINISTIC', 'Deterministic, reproducible execution'],
   ['5', 'EXPERT CONTROL', 'Expert-in-the-loop control with override capability'],
   ['6', 'DOMAIN KNOWLEDGE', 'Domain expertise explicitly encoded into system reasoning'],
